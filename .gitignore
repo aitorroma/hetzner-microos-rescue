@@ -1,0 +1,10 @@
+*.log
+*.known_hosts
+*.key
+*.pem
+*.qcow2
+*.raw
+authorized_keys
+.env
+.env.*
+graphify-out/
